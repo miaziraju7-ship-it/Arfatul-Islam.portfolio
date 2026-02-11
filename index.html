@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Arfatul Islam | Professional Freelancer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#fff; --text:#333; --primary:#0a2540;
+}
+.dark{
+  --bg:#0f172a; --card:#1e293b; --text:#e5e7eb; --primary:#38bdf8;
+}
+body{margin:0;font-family:Arial,sans-serif;background:var(--bg);color:var(--text);transition:0.3s;}
+header{background:linear-gradient(135deg,#0a2540,#133b6b);color:white;padding:50px 20px;}
+.hero{max-width:1100px;margin:auto;display:flex;flex-wrap:wrap;gap:30px;align-items:center;animation:fadeIn 1s;}
+.hero img{width:200px;height:200px;border-radius:50%;border:4px solid #fff;object-fit:cover;}
+.btn{display:inline-block;margin:6px 6px 6px 0;padding:10px 16px;background:#fff;color:#0a2540;border-radius:5px;text-decoration:none;font-weight:bold;font-size:14px;}
+.btn:hover{opacity:0.85;}
+section{max-width:1100px;margin:auto;padding:40px 20px;animation:slideUp 0.8s;}
+h2{color:var(--primary);border-left:5px solid var(--primary);padding-left:10px;}
+.card{background:var(--card);padding:25px;margin-top:15px;border-radius:8px;box-shadow:0 3px 8px rgba(0,0,0,0.08);}
+.skills .bar{background:#ccc;border-radius:20px;overflow:hidden;margin:8px 0;}
+.skills .fill{background:var(--primary);color:white;padding:6px 10px;font-size:12px;}
+footer{background:#0a2540;color:white;text-align:center;padding:20px;font-size:14px;}
+.toggle{position:fixed;top:15px;right:15px;padding:8px 12px;border:none;border-radius:20px;background:#fff;cursor:pointer;font-weight:bold;}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes slideUp{from{transform:translateY(20px);opacity:0}to{transform:translateY(0);opacity:1}}
+a{color:var(--primary);text-decoration:none;}
+a:hover{text-decoration:underline;}
+</style>
+</head>
+<body>
+
+<button class="toggle" onclick="toggleDark()">🌙 Dark</button>
+
+<header>
+<div class="hero">
+<img src="profile.jpg" alt="Profile Photo">
+<div>
+<h1>Arfatul Islam</h1>
+<p>Freelancer | Resume Writer | Translator | Data Entry Specialist</p>
+<a class="btn" href="mailto:samim404226@gmail.com">📧 Email</a>
+<a class="btn" href="https://wa.me/8801620404226" target="_blank">💬 WhatsApp</a>
+<a class="btn" href="https://www.fiverr.com/samim24x7" target="_blank">💼 Fiverr</a>
+<a class="btn" href="https://www.upwork.com/freelancers/~0132baf30cd65bd799" target="_blank">💼 Upwork</a>
+<a class="btn" href="cv.pdf" target="_blank">⬇️ Download CV</a>
+</div>
+</div>
+</header>
+
+<section>
+<h2>Services</h2>
+<div class="card">
+<ul>
+<li>ATS Resume & CV Writing</li>
+<li>English ↔ Bangla Translation</li>
+<li>Data Entry & Google Sheets</li>
+<li>Cover Letter Writing</li>
+<li>LinkedIn Profile Setup & Optimization</li>
+</ul>
+</div>
+</section>
+
+<section>
+<h2>Skills</h2>
+<div class="card skills">
+<div>MS Word</div><div class="bar"><div class="fill" style="width:90%">90%</div></div>
+<div>Google Docs</div><div class="bar"><div class="fill" style="width:90%">90%</div></div>
+<div>Excel / Sheets</div><div class="bar"><div class="fill" style="width:80%">80%</div></div>
+<div>ATS Resume Formatting</div><div class="bar"><div class="fill" style="width:85%">85%</div></div>
+<div>English ↔ Bangla Translation</div><div class="bar"><div class="fill" style="width:85%">85%</div></div>
+<div>Web Research</div><div class="bar"><div class="fill" style="width:75%">75%</div></div>
+</div>
+</section>
+
+<section>
+<h2>Work Samples</h2>
+<div class="card">
+<p>📊 <strong>Data Entry Sample (Google Sheets):</strong> <a href="https://docs.google.com/spreadsheets/d/11SnwepmsCEmAvat_s8qLayGosUq8wBzzcpZ6xAy1wSs/edit?usp=drivesdk" target="_blank">View Sheet</a></p>
+<p>🌐 <strong>Translation Sample (Google Docs):</strong> <a href="https://docs.google.com/document/d/1bsMQCx4FB_46rTnz81yDK1PkfOQ1GbjU5Sf1emlyQ3Y/edit?usp=drivesdk" target="_blank">View Document</a></p>
+</div>
+</section>
+
+<section>
+<h2>Portfolio Notes</h2>
+<div class="card">
+<p>All translations and data entry work are professionally done with attention to detail. Samples above represent real projects.</p>
+<p>Clients can request full project documents upon hiring.</p>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Arfatul Islam — Professional Freelancer Portfolio</p>
+</footer>
+
+<script>
+function toggleDark(){
+ document.body.classList.toggle('dark');
+}
+</script>
+
+</body>
+</html>
